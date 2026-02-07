@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Booking Website</title>
+  <link rel="stylesheet" href="ai.css">
+  <link rel="stylesheet" href="destinations.css">
+</head>
+<body>
+<header class="navbar">
+  <div class="logo">Airstay &#127757;</div>
+  <div class="nav-right">Sign in</div>
+</header>
+<section class="hero">
+  <div class="booking-card">
+
+    <!-- Tabs -->
+    <div class="tabs">
+      <button class="tab active">🏨 Hotels</button>
+      <button class="tab">✈ Flights</button>
+      <button class="tab">🏠 Homes</button>
+      <button class="tab">🎯 Activities</button>
+    </div>
+
+    <!-- Stay Type -->
+    <div class="stay-type">
+      <button class="stay active">Overnight Stays</button>
+      <button class="stay">Day Use Stays</button>
+    </div>
+
+    <!-- Search Form -->
+    <form id="searchForm">
+
+      <div class="field">
+        <input type="text" placeholder="Enter a destination or property" required>
+      </div>
+
+      <div class="field-row">
+       From <input type="date" required>
+       To <input type="date" required>
+      </div>
+
+      <div class="field">
+        <select>
+          <option>2 Adults · 1 Room</option>
+          <option>1 Adult · 1 Room</option>
+          <option>3 Adults · 2 Rooms</option>
+        </select>
+      </div>
+
+      <button class="search-btn">SEARCH</button>
+
+    </form>
+  </div>
+</section>
+<!-- Booking Section -->
+<section class="hero">
+  <!-- booking card here -->
+</section>
+
+<!-- Top Destinations Section -->
+<section class="section">
+  <!-- destinations cards code -->
+</section>
+
+<!-- Promotions Section -->
+<section class="section">
+  <!-- promotions code -->  <div class="section-header">
+    <h2>Accommodation Promotions</h2>
+    <span class="view-all">View all </span>
+  </div>
+
+  <div class="promo-row">
+    <img src="html.webp" class="promo-card">
+    <img src="html1.webp" class="promo-card">
+    <img src="html3.webp" class="promo-card">
+  </div>
+  <!-- promotions code -->  <div class="section-header">
+    <h2>Top Destinations</h2>
+    <span class="view-all">Explore more</span>
+  </div>
+
+  <div class="destinations-grid">
+    <div class="destination-card">
+      <img src="paris.jpg" alt="Paris">
+      <div class="destination-info">
+        <h3>Paris</h3>
+        <p>France</p>
+      </div>
+    </div>
+    <div class="destination-card">
+      <img src="toyko.jpg" alt="Tokyo">
+      <div class="destination-info">
+        <h3>Tokyo</h3>
+        <p>Japan</p>
+      </div>
+    </div>
+    <div class="destination-card">
+      <img src="new york.jpg" alt="New York">
+      <div class="destination-info">
+        <h3>New York</h3>
+        <p>USA</p>
+      </div>
+    </div>
+    <div class="destination-card">
+      <img src="london.jpg" alt="London">
+      <div class="destination-info">
+        <h3>London</h3>
+        <p>UK</p>
+      </div>
+    </div>
+  </div>  <!-- Featured Properties Section -->
+  <div class="section-header">
+    <h2>Featured Properties</h2>
+    <span class="view-all">See all properties</span>
+  </div>
+
+  <div class="destinations-grid">
+    <div class="destination-card">
+      <img src="luxury.jpg" alt="Luxury Resort">
+      <div class="destination-info">
+        <h3>Grand Oasis Resort</h3>
+        <p>⭐⭐⭐⭐⭐ · Maldives</p>
+      </div>
+    </div>
+    <div class="destination-card">
+      <img src="city hotel.jpg" alt="City Hotel">
+      <div class="destination-info">
+        <h3>Urban Skyline Hotel</h3>
+        <p>⭐⭐⭐⭐ · Dubai</p>
+      </div>
+    </div>
+  </div>
+  <!-- Featured Properties Section -->  <!-- Customer Reviews Section -->
+  <div class="section-header">
+    <h2>What Our Guests Say</h2>
+    <span class="view-all">Read all reviews</span>
+  </div>
+
+  <div class="destinations-grid">
+    <div class="destination-card">
+      <div class="destination-info">
+        <p>"The booking process was seamless and the hotel exceeded our expectations. Highly recommended!"</p>
+        <h3>- Sarah J.</h3>
+      </div>
+    </div>
+    <div class="destination-card">
+      <div class="destination-info">
+        <p>"Found the best flight deals here. Saved over $200 on my trip to Tokyo!"</p>
+        <h3>- Mark T.</h3>
+      </div>
+    </div>
+  </div>
+  
+  
+</section>
+<!-- Search Results -->
+<div id="results" class="results" style="display:none;">
+  <h2>Available Results</h2>
+  <div id="resultList"></div>
+</div><!-- Back to Top Button -->
+<button id="backToTop" style="position: fixed; bottom: 20px; right: 20px; padding: 10px 15px; background: #003580; color: white; border: none; border-radius: 5px; cursor: pointer; display: none;">↑ Top</button>
+
+<script>
+  // Simple script to handle the back to top button visibility
+  window.onscroll = function() {
+    const btn = document.getElementById("backToTop");
+    if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+      btn.style.display = "block";
+    } else {
+      btn.style.display = "none";
+    }
+  };
+  document.getElementById("backToTop").onclick = function() {
+    window.scrollTo({top: 0, behavior: 'smooth'});
+  };
+</script><!-- Additional Features Section -->
+<section class="section">
+  <div class="section-header">
+    <h2>Why Choose Airstay?</h2>
+  </div>
+  <div class="destinations-grid">
+    <div class="destination-card" style="text-align: center; padding: 20px;">
+      <h3>Best Price Guarantee</h3>
+      <p>Find a lower price? We'll match it, no questions asked.</p>
+    </div>
+    <div class="destination-card" style="text-align: center; padding: 20px;">
+      <h3>24/7 Support</h3>
+      <p>Our dedicated team is here to help you at any time of the day.</p>
+    </div>
+    <div class="destination-card" style="text-align: center; padding: 20px;">
+      <h3>Secure Payments</h3>
+      <p>Your data is protected by industry-leading encryption technology.</p>
+    </div>
+  </div>
+</section>
+<!-- Partners Section -->
+<section class="section" style="text-align: center; padding: 20px;">
+  <div class="section-header">
+    <h2>Our Trusted Partners</h2>
+  </div>
+  <div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; opacity: 0.6; filter: grayscale(100%);">
+    <span style="font-weight: bold; font-size: 1.2rem;">Global Airways</span>
+    <span style="font-weight: bold; font-size: 1.2rem;">Luxury Inn</span>
+    <span style="font-weight: bold; font-size: 1.2rem;">Oceanic Travels</span>
+    <span style="font-weight: bold; font-size: 1.2rem;">City Rentals</span>
+  </div>
+</section>
+<!-- Contact Support Section -->
+<section class="section" style="padding: 40px 20px; text-align: center;">
+  <div class="section-header">
+    <h2>Need Help?</h2>
+  </div>
+  <p>Our customer service team is available 24/7 to assist you with your bookings.</p>
+  <div style="margin-top: 20px;">
+    <a href="mailto:support@airstay.com" style="text-decoration: none; color: #003580; font-weight: bold; margin: 0 15px;">Email Us</a>
+    <span style="color: #ccc;">|</span>
+    <a href="tel:+1234567890" style="text-decoration: none; color: #003580; font-weight: bold; margin: 0 15px;">Call +1 (234) 567-890</a>
+  </div>
+</section>
+  <div class="section-header">
+    <h2>Subscribe to our Newsletter</h2>
+  </div>
+  <div class="field" style="max-width: 500px; margin: 20px auto; text-align: center;">
+    <p>Get the latest travel deals and updates directly in your inbox.</p>
+    <input type="email" placeholder="Enter your email address" style="width: 100%; padding: 10px; margin-bottom: 10px;">
+    <button class="search-btn" style="width: auto; padding: 10px 30px;">Subscribe</button>
+  </div>
+   <section class="section" style="background-color: #f0f4f8; padding: 40px 20px; text-align: center; border-radius: 8px; margin: 20px;">
+  <div class="section-header">
+    <h2>Book on the go</h2>
+  </div>
+  <p>Download the Airstay app for exclusive mobile-only deals and real-time trip updates.</p>
+  <div style="margin-top: 20px;">
+    <button class="search-btn" style="width: auto; padding: 10px 20px; margin: 5px;">App Store</button>
+    <button class="search-btn" style="width: auto; padding: 10px 20px; margin: 5px;">Google Play</button>
+  </div>
+</section> 
+<footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>About Us</h4>
+        <p>Your trusted partner for seamless travel bookings and unforgettable experiences around the world.</p>
+      </div>
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Support Center</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <span>Facebook</span> | <span>Twitter</span> | <span>Instagram</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Booking Website. All rights reserved.</p>
+    </div>
+  </footer>
+
+
+<script src="ai.js"></script>
+
+</body>
+</html>
